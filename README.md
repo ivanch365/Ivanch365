@@ -10,7 +10,8 @@ I'm passionate about using data to solve real-world business problems and enjoy 
 
 - Looking for Summer 2027 internships
 - Building data analytics and machine learning projects
-- Learning more about data visualization
+- Learning more about data visualization, Tableau, Power BI
+- Learning Git
 
 ## 💻 Skills
 
@@ -18,10 +19,7 @@ I'm passionate about using data to solve real-world business problems and enjoy 
 - SQL
 - Java
 - R
-- Git
 - Excel
-- Tableau
-- Power BI
 
 ## 📂 Featured Projects
 
