@@ -1,8 +1,5 @@
 ## Hi, I am Ivan 👋
 
-<!--
-**ivanch365/Ivanch365** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 🎓 Business and Computer Science (BUCS) student at the University of British Columbia
 
 📊 Aspiring Data Analyst | Data Scientist
