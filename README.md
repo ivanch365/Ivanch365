@@ -2,7 +2,7 @@
 
 🎓 Business and Computer Science (BUCS) student at the University of British Columbia
 
-📊 Aspiring Data Analyst | Data Scientist
+📊 **Aspiring Data Analyst | Data Scientist**
 
 I'm passionate about using data to solve real-world business problems and enjoy working with Python, SQL, and R.
 
