@@ -23,7 +23,7 @@ I'm passionate about using data to solve real-world business problems and enjoy 
 
 ## 📂 Featured Projects
 
-- 📊 Financial program
+- 📊 Financial Program
 - 🏠 Housing Price Prediction
 
 ## 📫 Connect with me
