@@ -59,7 +59,7 @@ Passionate about using data to solve real-world business problems and enjoy work
 3. Mobile interface
 4. Local data storage
 
-- 💊 **Medical Diagnostic Program (Python)**
+- 💊 **Medical Diagnostic Program - medical-expert-system (Python)**
 
 1. Implemented binary-tree decision system
 2. Simulates preliminary diagnosis
