@@ -1,6 +1,7 @@
 ## Hi, I am Ivan 👋
 
-🎓 Business and Computer Science (BUCS) student at the University of British Columbia. 
+🎓 Business and Computer Science (BUCS) student at the University of British Columbia with interests in **Data Analytics**, **Data Science**, and **Machine Learning**.
+
 **Major** includes the following:
 - **Business courses** such as *Finance*, *Accounting*, *Logistics*, and *Marketing*
 - **Computer Science courses** such as *Software Construction*, *Introduction to Computer Systems*, *Models of Computation*, and *Applied Machine Learning*
