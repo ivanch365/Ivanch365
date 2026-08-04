@@ -69,7 +69,7 @@ Passionate about using data to solve real-world business problems and enjoy work
 
 - 🏠 **Housing Price Prediction**
 
-**NYC Airbnb Data Analytics**
+**NYC Airbnb Price Analysis**
 
 1. Exploratory Data Analysis
 2. Feature engineering
