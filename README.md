@@ -43,7 +43,8 @@ Passionate about using data to solve real-world business problems and enjoy work
 
 ## 📂 Featured Projects
 
-- 📊 Financial Program
+- 📊 **Financial Program**
+
 2 Versions of Personal Finance Manager program **Finflow**
 
 **Personal Finance Manager (Java) - Finflow**
@@ -58,7 +59,7 @@ Passionate about using data to solve real-world business problems and enjoy work
 3. Mobile interface
 4. Local data storage
 
-- 💊 Medical Diagnostic Program **(Python)**
+- 💊 **Medical Diagnostic Program (Python)**
 
 1. Implemented binary-tree decision system
 2. Simulates preliminary diagnosis
@@ -66,7 +67,8 @@ Passionate about using data to solve real-world business problems and enjoy work
 4. Recursive search
 5. User interaction
 
-- 🏠 Housing Price Prediction
+- 🏠 **Housing Price Prediction**
+
 **NYC Airbnb Data Analytics**
 
 1. Exploratory Data Analysis
